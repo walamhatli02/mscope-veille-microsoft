@@ -866,6 +866,81 @@
   },
   {
     "article": {
+      "source": "Azure Updates",
+      "titre": "[Launched] Generally Available: Geo-Replication on partitioned namespaces for Azure Service Bus Premium",
+      "lien": "https://azure.microsoft.com/updates?id=579021",
+      "date": "Mon, 02 Nov 2026 18:00:51 Z",
+      "contenu": "Geo-Replication on partitioned namespaces for\nAzure Service Bus Premium is now generally available. You can now combine the\nthroughput benefits of partitioning with the reliability of replicating your\nmessages and metadata to a secondary Azure region. Par"
+    },
+    "decision": {
+      "important": true,
+      "score": 7,
+      "raison": "Nouvelle fonctionnalité majeure pour Azure Service Bus Premium, utile pour conseiller les clients sur la haute disponibilité et la résilience.",
+      "resume": "Azure Service Bus Premium propose désormais la réplication géographique sur des namespaces partitionnés, combinant la performance de partitionnement avec la fiabilité de la réplication vers une région secondaire. Cette amélioration permet aux clients d’assurer une haute disponibilité et une continuité de service accrue."
+    }
+  },
+  {
+    "article": {
+      "source": "Azure Updates",
+      "titre": "[Launched] Generally Available: Azure Site Recovery for Azure Local",
+      "lien": "https://azure.microsoft.com/updates?id=579111",
+      "date": "Mon, 02 Nov 2026 17:49:48 Z",
+      "contenu": "Azure Site Recovery support for Azure Local is now generally available, making enterprise-grade disaster recovery simpler, accessible, easier to setup and secure than ever before. Customers can protect supported Windows and Linux virtual machines by repli"
+    },
+    "decision": {
+      "important": true,
+      "score": 7,
+      "raison": "Nouvelle fonctionnalité Azure Site Recovery GA pour Azure Local, utile pour conseiller clients sur DR.",
+      "resume": "Azure Site Recovery pour Azure Local est désormais disponible en général, offrant une solution de reprise après sinistre d'entreprise plus simple, sécurisée et facile à configurer pour les VM Windows et Linux. Cette amélioration permet aux clients de protéger leurs environnements locaux avec la même fiabilité que dans le cloud."
+    }
+  },
+  {
+    "article": {
+      "source": "Azure Updates",
+      "titre": "[Launched] Generally Available: Enhanced Azure Site Recovery support for VMSS Flex",
+      "lien": "https://azure.microsoft.com/updates?id=578926",
+      "date": "Tue, 03 Nov 2026 18:32:01 Z",
+      "contenu": "Azure Site Recovery now offers an enhanced disaster recovery experience for virtual machines in Virtual Machine Scale Sets with flexible orchestration. The update improves target configuration and end-to-end recovery workflows, including failover, reprote"
+    },
+    "decision": {
+      "important": true,
+      "score": 7,
+      "raison": "Nouvelle fonctionnalité majeure d'Azure Site Recovery qui améliore la récupération pour les VMSS Flex, utile pour conseiller les clients sur la continuité d'activité.",
+      "resume": "Azure Site Recovery a lancé une version améliorée qui prend en charge les Virtual Machine Scale Sets (VMSS) avec orchestration flexible. L'update simplifie la configuration cible et les flux de travail de récupération, notamment les basculements et les reprotages, offrant une expérience de reprise après sinistre plus fluide pour les clients utilisant des VMSS."
+    }
+  },
+  {
+    "article": {
+      "source": "Microsoft Security Blog",
+      "titre": "Microsoft named a Leader in the 2026 Gartner® Magic Quadrant™ for AI Agent Management Platforms",
+      "lien": "https://www.microsoft.com/en-us/security/blog/2026/11/03/microsoft-named-a-leader-in-the-2026-gartner-magic-quadrant-for-ai-agent-management-platforms/",
+      "date": "Tue, 03 Nov 2026 17:00:00 +0000",
+      "contenu": "Read why Gartner named Microsoft a Leader in the inaugural 2026 Magic Quadrant for AI Agent Management Platforms. The post Microsoft named a Leader in the 2026 Gartner® Magic Quadrant™ for AI Agent Management Platforms appeared first on Microsoft Security Blog ."
+    },
+    "decision": {
+      "important": true,
+      "score": 7,
+      "raison": "L’article met en avant la reconnaissance de Microsoft dans le domaine de la gestion d’agents IA, un sujet très vendeur et pertinent pour les solutions IA et Copilot, aidant l’équipe à valoriser les capacités Microsoft.",
+      "resume": "Microsoft a été désigné Leader dans le premier Magic Quadrant 2026 pour les plateformes de gestion d’agents IA par Gartner. Cette reconnaissance souligne la position dominante de Microsoft dans l’IA et renforce la crédibilité des solutions IA, notamment Copilot, pour les clients."
+    }
+  },
+  {
+    "article": {
+      "source": "GitHub Blog",
+      "titre": "Beyond code generation: A developer’s guide to agentic engineering",
+      "lien": "https://github.blog/ai-and-ml/github-copilot/beyond-code-generation-a-developers-guide-to-agentic-engineering/",
+      "date": "Fri, 06 Nov 2026 22:15:59 +0000",
+      "contenu": "Writing code got faster. The work around it didn't. See how you can plan, write code, review changes, and investigate production issues with GitHub Copilot, and what work still needs your judgment. The post Beyond code generation: A developer’s guide to agentic engineering appeared first on The GitHub Blog ."
+    },
+    "decision": {
+      "important": true,
+      "score": 7,
+      "raison": "L’article traite de GitHub Copilot, une solution d’IA de Microsoft, et présente des avancées qui peuvent être exploitées pour conseiller les clients sur l’automatisation du développement et la productivité, ce qui est pertinent pour la vente de licences Microsoft.",
+      "resume": "L’article explique comment GitHub Copilot permet aux développeurs de planifier, écrire, revoir et dépanner du code, tout en soulignant les limites où l’intervention humaine reste nécessaire. Il met en avant l’approche « agentic engineering » qui donne plus de contrôle aux développeurs tout en tirant parti de l’IA pour accélérer le cycle de développement."
+    }
+  },
+  {
+    "article": {
       "source": "Microsoft 365 Blog",
       "titre": "ESPC 2026 is coming to Amsterdam: Bringing Microsoft and the community together",
       "lien": "https://www.microsoft.com/en-us/microsoft-365/blog/2026/09/10/espc-2026-is-coming-to-amsterdam-bringing-microsoft-and-the-community-together/",
@@ -1059,6 +1134,66 @@
       "score": 6,
       "raison": "Nouvelle fonctionnalité d'Azure Migrate qui permet la découverte et l'évaluation de NAS, utile pour conseiller les clients sur la migration vers Azure.",
       "resume": "Azure Migrate a ajouté la prise en charge de la découverte et de l'évaluation des partages NAS, notamment pour Dell PowerScale (OneFS) et NetApp ONTAP. Cette amélioration facilite la planification des migrations vers Azure pour les clients utilisant ces solutions de stockage."
+    }
+  },
+  {
+    "article": {
+      "source": "Azure Updates",
+      "titre": "[In preview] Public Preview: Extend immutability for PITR backups for Azure SQL Database and Azure SQL Managed Instance",
+      "lien": "https://azure.microsoft.com/updates?id=579305",
+      "date": "Tue, 03 Nov 2026 18:36:12 Z",
+      "contenu": "With this enhancement, you have the ability to lock your retention to the configured PITR retention, beyond the default 7 days of immutable backups that are already available. This is especially useful for financial customers who typically have 35 days of"
+    },
+    "decision": {
+      "important": true,
+      "score": 6,
+      "raison": "Nouvelle fonctionnalité majeure d’Azure SQL Database qui améliore la conformité des sauvegardes, utile pour conseiller les clients financiers.",
+      "resume": "Azure propose désormais la possibilité d’étendre l’immutabilité des sauvegardes PITR pour Azure SQL Database et Managed Instance, au-delà des 7 jours par défaut. Cette option permet de verrouiller la rétention configurée, ce qui est particulièrement pertinent pour les clients du secteur financier qui exigent des périodes de conservation plus longues."
+    }
+  },
+  {
+    "article": {
+      "source": "Azure Updates",
+      "titre": "Generally Available: Route maps for Azure Route Server",
+      "lien": "https://azure.microsoft.com/updates?id=578966",
+      "date": "Wed, 04 Nov 2026 18:39:41 Z",
+      "contenu": "Route maps for Azure Route Server are now generally available in the Azure public cloud. Route maps provide fine-grained control over inbound and outbound routing across hybrid connections. Customers can manage routes advertised to and from Azure Route Se"
+    },
+    "decision": {
+      "important": true,
+      "score": 6,
+      "raison": "Nouvelle fonctionnalité Azure Route Server qui peut être valorisée auprès des clients Azure, mais pas directement liée aux licences Microsoft 365 ou Dynamics.",
+      "resume": "Azure a rendu disponibles les Route maps pour Azure Route Server, offrant un contrôle granulaire sur le routage entrant et sortant des connexions hybrides. Cette amélioration permet aux clients de mieux gérer les routes annoncées vers et depuis Azure, renforçant la flexibilité et la sécurité des réseaux hybrides."
+    }
+  },
+  {
+    "article": {
+      "source": "Azure Updates",
+      "titre": "[In preview] Public Preview: Multi-disk crash-consistent VM restore points for Premium SSD v2 and Ultra Disks on VMs with SCSI disk controller",
+      "lien": "https://azure.microsoft.com/updates?id=579162",
+      "date": "Wed, 04 Nov 2026 17:13:51 Z",
+      "contenu": "Multi-disk crash-consistent restore points for Azure virtual machines with Premium SSD v2 and Ultra data disks are now available in public preview on VMs with SCSI disk controllers. You can use this to capture the agent-less crash consistent restore point"
+    },
+    "decision": {
+      "important": true,
+      "score": 6,
+      "raison": "Nouvelle fonctionnalité Azure (restore points multi-disques) qui peut être valorisée auprès des clients Azure, même si c’est en preview.",
+      "resume": "Azure propose désormais en prévisualisation des points de restauration cohérents sur plusieurs disques pour les VM utilisant des disques Premium SSD v2 ou Ultra avec contrôleur SCSI. Cette option permet de capturer des points de restauration sans agent, améliorant la résilience et la récupération des données."
+    }
+  },
+  {
+    "article": {
+      "source": "Azure Updates",
+      "titre": "[Launched] Generally Available: WAF Insights for Azure Application Gateway",
+      "lien": "https://azure.microsoft.com/updates?id=579280",
+      "date": "Thu, 05 Nov 2026 17:11:31 Z",
+      "contenu": "WAF Insights for Azure Application Gateway Web Application Firewall (WAF) is now generally available. WAF Insights is a built-in experience in the WAF policy that brings WAF logs and metrics together in interactive dashboards, so you can investigate block"
+    },
+    "decision": {
+      "important": true,
+      "score": 6,
+      "raison": "Nouvelle fonctionnalité Azure (WAF Insights) qui peut être utilisée pour conseiller les clients sur la sécurité des applications, donc utile pour la vente.",
+      "resume": "WAF Insights pour Azure Application Gateway est désormais disponible en général. Cette fonctionnalité intègre les journaux et métriques WAF dans des tableaux de bord interactifs, permettant aux utilisateurs d’investiguer les blocages et d’analyser la sécurité de leurs applications web."
     }
   }
 ]
