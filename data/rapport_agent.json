@@ -941,6 +941,141 @@
   },
   {
     "article": {
+      "source": "Azure Updates",
+      "titre": "[In preview] Public Preview: Modernize Arc-enabled Windows Servers with Azure File Sync",
+      "lien": "https://azure.microsoft.com/updates?id=579854",
+      "date": "Mon, 09 Nov 2026 17:20:57 Z",
+      "contenu": "Azure File Sync provides hybrid access or seamless migration of data from Windows Server to Azure Files while preserving the familiar local file server experience for users and applications. Now in preview, users have a guided Azure portal experience to s"
+    },
+    "decision": {
+      "important": true,
+      "score": 7,
+      "raison": "Nouvelle fonctionnalité Azure File Sync en prévisualisation qui permet la migration hybride des serveurs Windows vers Azure, utile pour conseiller les clients sur la modernisation de leurs infrastructures.",
+      "resume": "Azure File Sync offre désormais une expérience guidée dans le portail Azure pour migrer ou synchroniser des données depuis des serveurs Windows vers Azure Files tout en conservant l’expérience locale. Cette prévisualisation permet aux clients de moderniser leurs serveurs Windows avec Azure tout en maintenant la familiarité des accès locaux."
+    }
+  },
+  {
+    "article": {
+      "source": "Azure Updates",
+      "titre": "[Launched] Generally Available: Azure Front Door edge actions",
+      "lien": "https://azure.microsoft.com/updates?id=579310",
+      "date": "Tue, 10 Nov 2026 18:55:09 Z",
+      "contenu": "Announcing the general availability of Azure Front Door edge\nactions (serverless compute at the edge). With edge actions, customers can execute lightweight\nJavaScript functions during Azure Front Door client request/response processing\nto make real-time d"
+    },
+    "decision": {
+      "important": true,
+      "score": 7,
+      "raison": "Nouvelle fonctionnalité Azure Front Door qui permet d'exécuter du code JavaScript côté edge, utile pour conseiller les clients sur l'optimisation des performances et la sécurité.",
+      "resume": "Azure Front Door lance la disponibilité générale des \"edge actions\", permettant aux clients d'exécuter des fonctions JavaScript légères lors du traitement des requêtes et réponses. Cette capacité serverless à la périphérie améliore la personnalisation, la performance et la sécurité des applications web."
+    }
+  },
+  {
+    "article": {
+      "source": "Azure Updates",
+      "titre": "[Launched] Generally Available: Azure Front Door mutual TLS authentication",
+      "lien": "https://azure.microsoft.com/updates?id=577678",
+      "date": "Thu, 12 Nov 2026 22:27:35 Z",
+      "contenu": "Mutual TLS (mTLS), also known as client certificate\nauthentication, is now generally available on Azure Front Door Premium. Use\nX.509 client certificates to help protect sensitive applications and APIs in\nbusiness-to-business, Internet of Things, financia"
+    },
+    "decision": {
+      "important": true,
+      "score": 7,
+      "raison": "Nouvelle fonctionnalité majeure d’Azure Front Door (authentification mTLS) qui peut être valorisée auprès des clients soucieux de la sécurité des applications et APIs.",
+      "resume": "Azure Front Door Premium propose désormais l’authentification mutual TLS (mTLS) via certificats X.509, renforçant la protection des applications et APIs sensibles. Cette disponibilité générale permet aux entreprises d’ajouter une couche de sécurité supplémentaire pour les échanges B2B, IoT ou financiers."
+    }
+  },
+  {
+    "article": {
+      "source": "Azure Updates",
+      "titre": "[In preview] Public Preview: SQL performance monitoring for Azure SQL Managed Instance",
+      "lien": "https://azure.microsoft.com/updates?id=574158",
+      "date": "Thu, 12 Nov 2026 16:59:40 Z",
+      "contenu": "The public preview of Microsoft-managed performance\nmonitoring for Azure SQL Managed Instance is now available. Customers monitoring business-critical SQL Managed Instance\nworkloads often rely on custom scripts and disconnected monitoring tools. This\nrequ"
+    },
+    "decision": {
+      "important": true,
+      "score": 7,
+      "raison": "Nouvelle fonctionnalité majeure de surveillance des performances pour Azure SQL Managed Instance, utile pour conseiller les clients.",
+      "resume": "Microsoft lance la prévisualisation publique d’un outil de surveillance des performances géré pour Azure SQL Managed Instance. Les clients peuvent désormais suivre les charges critiques sans scripts personnalisés, améliorant la gestion et la fiabilité des bases de données."
+    }
+  },
+  {
+    "article": {
+      "source": "Azure Updates",
+      "titre": "Generally Available: Cobalt 200 Arm-based Dplsv7, Dpsv7, Epsv7, Mpsv4, and Lpsv5-series Virtual Machines",
+      "lien": "https://azure.microsoft.com/updates?id=581298",
+      "date": "Tue, 17 Nov 2026 23:55:53 Z",
+      "contenu": "The general purpose Dpsv7 and Dplsv7, memory-optimized Epsv7, high-memory Mpsv4, and dense storage Lpsv5 VMs are now generally available. These virtual machines deliver significant enhancements over the previous generation Cobalt 100 VMs, offering improve"
+    },
+    "decision": {
+      "important": true,
+      "score": 7,
+      "raison": "L’article annonce de nouvelles séries de machines virtuelles Azure, ce qui constitue un nouveau produit/service Microsoft pouvant être vendu ou conseillé par l’équipe commerciale.",
+      "resume": "Azure a rendu disponibles les séries de machines virtuelles Dpsv7, Dplsv7, Epsv7, Mpsv4 et Lpsv5, offrant des améliorations significatives par rapport aux générations précédentes. Ces nouvelles VM couvrent des besoins généraux, mémoire optimisée, haute mémoire et stockage dense, ce qui permet aux clients d’optimiser leurs charges de travail sur Azure."
+    }
+  },
+  {
+    "article": {
+      "source": "Azure Updates",
+      "titre": "[Launched] Generally Available: Intel and AMD v6 with temp disk for Azure Database for PostgreSQL",
+      "lien": "https://azure.microsoft.com/updates?id=579590",
+      "date": "Tue, 17 Nov 2026 23:52:49 Z",
+      "contenu": "Azure Database for PostgreSQL Flexible Server is announcing the general availability of Intel and AMD v6 compute tiers with local temporary disk. The new v6 generation expands the Flexible Server compute portfolio with higher performance, larger scale, an"
+    },
+    "decision": {
+      "important": true,
+      "score": 7,
+      "raison": "Nouvelle génération de serveurs PostgreSQL Azure avec meilleure performance et disque temporaire, utile pour conseiller les clients.",
+      "resume": "Azure Database for PostgreSQL Flexible Server lance la disponibilité générale des nouveaux tiers de calcul Intel et AMD v6, offrant une performance accrue, une plus grande échelle et un disque temporaire local. Cette amélioration permet aux clients d’optimiser leurs charges de travail PostgreSQL sur Azure."
+    }
+  },
+  {
+    "article": {
+      "source": "Azure Updates",
+      "titre": "[Launched] Generally Available: Intel and AMD v5 diskless tier for Azure Database for PostgreSQL",
+      "lien": "https://azure.microsoft.com/updates?id=579595",
+      "date": "Tue, 17 Nov 2026 23:51:44 Z",
+      "contenu": "Azure Database for PostgreSQL Flexible Server is announcing the general availability of Intel and AMD V5 diskless compute. These new options expand the v5 compute portfolio with General Purpose and Memory Optimized SKUs that do not include local temporary"
+    },
+    "decision": {
+      "important": true,
+      "score": 7,
+      "raison": "Nouvelle option de calcul (diskless) pour Azure Database for PostgreSQL, ce qui constitue une amélioration notable pouvant être utilisée pour conseiller les clients sur les performances et la flexibilité.",
+      "resume": "Azure Database for PostgreSQL Flexible Server lance la disponibilité générale des options de calcul Intel et AMD V5 sans disque local. Ces nouvelles variantes, disponibles en SKU General Purpose et Memory Optimized, offrent une performance accrue sans stockage temporaire, élargissant ainsi le portefeuille de solutions v5 pour les clients Azure."
+    }
+  },
+  {
+    "article": {
+      "source": "Azure Updates",
+      "titre": "[Launched] Generally Available: Geo-redundant backup and restore for Azure HorizonDB",
+      "lien": "https://azure.microsoft.com/updates?id=574168",
+      "date": "Tue, 17 Nov 2026 23:47:55 Z",
+      "contenu": "Geo-redundant backup and restore for Azure HorizonDB is now available. You can use geo-redundant backups to strengthen data protection and restore your HorizonDB deployment in another Azure region when needed.  With this capability, you have an additional"
+    },
+    "decision": {
+      "important": true,
+      "score": 7,
+      "raison": "Nouvelle fonctionnalité de sauvegarde géo-redondante pour Azure HorizonDB, utile pour la protection des données et la continuité d'activité, ce qui peut être argumenté aux clients.",
+      "resume": "Azure a rendu disponible la sauvegarde géo-redondante pour HorizonDB, permettant de protéger les données et de restaurer une base dans une autre région Azure en cas de besoin. Cette amélioration renforce la résilience et la disponibilité des déploiements HorizonDB."
+    }
+  },
+  {
+    "article": {
+      "source": "Azure Updates",
+      "titre": "[Launched] Generally Available: Throughput buckets in Azure Cosmos DB",
+      "lien": "https://azure.microsoft.com/updates?id=571488",
+      "date": "Tue, 17 Nov 2026 23:44:26 Z",
+      "contenu": "We're excited to announce the general availability of throughput buckets in Azure Cosmos DB. You can manage the resource consumption of multiple workloads using the same container by limiting the maximum throughput a workload can consume. You may need to"
+    },
+    "decision": {
+      "important": true,
+      "score": 7,
+      "raison": "Nouvelle fonctionnalité majeure d'Azure Cosmos DB qui permet une meilleure gestion des ressources, utile pour conseiller les clients.",
+      "resume": "Azure Cosmos DB lance la disponibilité générale des \"throughput buckets\", permettant de limiter la consommation maximale de débit d'un workload dans un même conteneur. Cela aide à gérer plusieurs charges de travail sur une seule base de données, améliorant l'efficacité et la prévisibilité des coûts."
+    }
+  },
+  {
+    "article": {
       "source": "Microsoft 365 Blog",
       "titre": "ESPC 2026 is coming to Amsterdam: Bringing Microsoft and the community together",
       "lien": "https://www.microsoft.com/en-us/microsoft-365/blog/2026/09/10/espc-2026-is-coming-to-amsterdam-bringing-microsoft-and-the-community-together/",
@@ -1194,6 +1329,36 @@
       "score": 6,
       "raison": "Nouvelle fonctionnalité Azure (WAF Insights) qui peut être utilisée pour conseiller les clients sur la sécurité des applications, donc utile pour la vente.",
       "resume": "WAF Insights pour Azure Application Gateway est désormais disponible en général. Cette fonctionnalité intègre les journaux et métriques WAF dans des tableaux de bord interactifs, permettant aux utilisateurs d’investiguer les blocages et d’analyser la sécurité de leurs applications web."
+    }
+  },
+  {
+    "article": {
+      "source": "Azure Updates",
+      "titre": "[Launched] Generally Available: Cobalt 200 compute for Azure Database for PostgreSQL",
+      "lien": "https://azure.microsoft.com/updates?id=579585",
+      "date": "Tue, 17 Nov 2026 23:50:40 Z",
+      "contenu": "Azure Database for PostgreSQL Flexible Server is announcing the general availability of Cobalt 200 ARM-based compute. Cobalt 200 expands the Flexible Server compute portfolio with Microsoft-designed ARM64-based compute, giving you an additional architectu"
+    },
+    "decision": {
+      "important": true,
+      "score": 6,
+      "raison": "Annonce d’une nouvelle option de calcul ARM pour Azure Database for PostgreSQL, ce qui peut influencer les recommandations de licences et de services aux clients.",
+      "resume": "Azure Database for PostgreSQL Flexible Server lance la disponibilité générale du compute ARM‑based Cobalt 200. Cette nouvelle option étend le portefeuille de calculs disponibles, offrant aux clients une architecture ARM64 conçue par Microsoft pour des charges de travail spécifiques."
+    }
+  },
+  {
+    "article": {
+      "source": "Microsoft Security Blog",
+      "titre": "Security for the agentic era, powered by Microsoft Perception",
+      "lien": "https://www.microsoft.com/en-us/security/blog/2026/11/17/security-for-the-agentic-era-powered-by-microsoft-perception/",
+      "date": "Tue, 17 Nov 2026 18:14:00 +0000",
+      "contenu": "Read about updates to Microsoft Perception and the new Microsoft Security cyber stack to defend against threats, secure agents, and protect your digital estate. The post Security for the agentic era, powered by Microsoft Perception appeared first on Microsoft Security Blog ."
+    },
+    "decision": {
+      "important": true,
+      "score": 6,
+      "raison": "L'article présente Microsoft Perception, un nouveau produit de sécurité, ce qui peut aider l'équipe à conseiller les clients sur les solutions de protection avancées.",
+      "resume": "Microsoft Perception est une nouvelle plateforme de sécurité qui intègre l’IA pour protéger les agents et les environnements numériques. Elle fait partie d’un nouveau « cyber stack » conçu pour défendre contre les menaces émergentes et sécuriser les actifs numériques des organisations."
     }
   }
 ]
