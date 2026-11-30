@@ -4012,5 +4012,33 @@
     "lien": "https://news.microsoft.com/source/emea/features/fantasy-premier-league-companion-gives-managers-a-new-tool-for-success/",
     "date": "2026-07-27T14:56:09+00:00",
     "contenu": "The post Fantasy Premier League Companion gives managers a new tool for success appeared first on Source ."
+  },
+  {
+    "source": "Azure Updates",
+    "titre": "Announcing: Azure File Sync in Australia Central, Australia Central 2, Austria East, Chile Central, Denmark East and Mexico Central",
+    "lien": "https://azure.microsoft.com/updates?id=582307",
+    "date": "2026-11-30T17:41:29+00:00",
+    "contenu": "Azure File Sync\nenables seamless tiering of data from on-premises Windows Servers to Azure\nFiles for hybrid use cases and simplified migration. It also enables you to\nleverage the performance, flexibility and compatibility of your on-premises\nWindows file"
+  },
+  {
+    "source": "Microsoft Security Blog",
+    "titre": "Defending against ARTEX with Microsoft Perception",
+    "lien": "https://www.microsoft.com/en-us/security/blog/2026/11/29/defending-against-artex-with-microsoft-perception/",
+    "date": "2026-11-29T18:15:41+00:00",
+    "contenu": "ARTEX attacks at machine speed. See how Microsoft Perception turns one threat article into exposure checks, detections, and prioritized fixes. The post Defending against ARTEX with Microsoft Perception appeared first on Microsoft Security Blog ."
+  },
+  {
+    "source": "GitHub Blog",
+    "titre": "More agents, fewer blind spots: Inside GitHub Copilot code review",
+    "lien": "https://github.blog/ai-and-ml/github-copilot/more-agents-fewer-blind-spots-inside-github-copilot-code-review/",
+    "date": "2026-11-30T17:30:00+00:00",
+    "contenu": "How Copilot code review combines independent AI reviewers to find more bugs with less noise. The post More agents, fewer blind spots: Inside GitHub Copilot code review appeared first on The GitHub Blog ."
+  },
+  {
+    "source": "GitHub Blog",
+    "titre": "Private vulnerability reporting is reshaping open source security on GitHub",
+    "lien": "https://github.blog/security/vulnerability-research/private-vulnerability-reporting-is-reshaping-open-source-security-on-github/",
+    "date": "2026-11-30T16:00:00+00:00",
+    "contenu": "More repositories are opening a private channel for vulnerability reports—and researchers are using it at record scale. Here’s what the data tells us about adoption, response times, advisory metadata, and the work ahead. The post Private vulnerability reporting is reshaping open source security on GitHub appeared first on The GitHub Blog ."
   }
 ]

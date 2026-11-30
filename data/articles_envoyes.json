@@ -3417,5 +3417,285 @@
     "lien": "https://www.microsoft.com/en-us/security/blog/2026/11/17/security-for-the-agentic-era-powered-by-microsoft-perception/",
     "date": "Tue, 17 Nov 2026 18:14:00 +0000",
     "contenu": "Read about updates to Microsoft Perception and the new Microsoft Security cyber stack to defend against threats, secure agents, and protect your digital estate. The post Security for the agentic era, powered by Microsoft Perception appeared first on Microsoft Security Blog ."
+  },
+  {
+    "source": "Microsoft Corporate Blog",
+    "titre": "Ignite 2026: Building the frontier ecosystem",
+    "lien": "https://blogs.microsoft.com/blog/2026/11/17/ignite-2026-building-the-frontier-ecosystem/",
+    "date": "Tue, 17 Nov 2026 18:36:03 +0000",
+    "contenu": "Satya Nadella, Microsoft Chairman and CEO, delivered the opening keynote at Ignite in San Francisco this morning. Here is an edited version of his remarks. This week is about two things: First is how we capitalize on new capabilities that are growing exponentially. And second is how do we build the capability to deal with... The post Ignite 2026: Building the frontier ecosystem appeared first on The Official Microsoft Blog ."
+  },
+  {
+    "source": "GitHub Blog",
+    "titre": "Maintainers don’t need more AI bug reports. They need fixes.",
+    "lien": "https://github.blog/open-source/maintainers/maintainers-dont-need-more-ai-bug-reports-they-need-fixes/",
+    "date": "Tue, 17 Nov 2026 18:29:29 +0000",
+    "contenu": "In the Codename MDASH pilot, GitHub and Microsoft turned thousands of raw AI findings into 99 checked, private reports with suggested fixes for six widely used open source projects. Maintainers have already fixed more than half. The post Maintainers don’t need more AI bug reports. They need fixes. appeared first on The GitHub Blog ."
+  },
+  {
+    "source": "GitHub Blog",
+    "titre": "Building the Agent Host Protocol for sessions that continue across devices",
+    "lien": "https://github.blog/engineering/engineering-principles/building-the-agent-host-protocol-for-sessions-that-continue-across-devices/",
+    "date": "Tue, 17 Nov 2026 18:20:40 +0000",
+    "contenu": "Discover how we built the open Agent Host Protocol to keep your agent sessions accessible across editors, apps, phones, and the cloud. The post Building the Agent Host Protocol for sessions that continue across devices appeared first on The GitHub Blog ."
+  },
+  {
+    "source": "Windows Blog",
+    "titre": "Edge for Business becomes the most used enterprise browser and unveils Ignite 2026 innovations",
+    "lien": "https://blogs.windows.com/msedgedev/2026/11/17/edge-for-business-ignite-2026-innovations/",
+    "date": "Tue, 17 Nov 2026 18:40:43 +0000",
+    "contenu": "https://www.youtube.com/watch?v=eK7msluMltY Summary: Edge for Business is the most used enterprise browser in the world. At Microsoft Ignite 2026, we're introducing new ways for users and agents to get more done. Deeper integrat The post Edge for Business becomes the most used enterprise browser and unveils Ignite 2026 innovations appeared first on Windows Blog ."
+  },
+  {
+    "source": "Windows Blog",
+    "titre": "Microsoft Ignite 2026: Building Windows for the next era of work",
+    "lien": "https://blogs.windows.com/windowsexperience/2026/11/17/microsoft-ignite-2026-building-windows-for-the-next-era-of-work/",
+    "date": "Tue, 17 Nov 2026 18:20:56 +0000",
+    "contenu": "Every major shift in computing has changed what people can do at work, and Microsoft Ignite 2026: Building Windows for the next era of work appeared first on Windows Blog ."
+  },
+  {
+    "source": "Windows Blog",
+    "titre": "Windows security at Ignite 2026: Start secure, protect what matters, prepare for AI",
+    "lien": "https://blogs.windows.com/windowsexperience/2026/11/17/windows-security-at-ignite-2026-start-secure-protect-what-matters-prepare-for-ai/",
+    "date": "Tue, 17 Nov 2026 18:15:58 +0000",
+    "contenu": "AI is changing the threat landscape as fast as it is changing the way we work. Attackers are using AI to find vulnerabilities, build exploits and scale their campaigns faster than ever, shrinking the time between a weakness being dis The post Windows security at Ignite 2026: Start secure, protect what matters, prepare for AI appeared first on Windows Blog ."
+  },
+  {
+    "source": "Windows Blog",
+    "titre": "Enterprise Deployment of Governed Agents on Windows",
+    "lien": "https://blogs.windows.com/windowsdeveloper/2026/11/17/enterprise-deployment-of-governed-agents-on-windows/",
+    "date": "Tue, 17 Nov 2026 18:15:01 +0000",
+    "contenu": "As AI agents become more capable, they promise substantial productivity gains across enterprise workflows. At the same time, they can collapse familiar execution boundaries and introduce new risk paths—from agent to human, agent to agent, agent to The post Enterprise Deployment of Governed Agents on Windows appeared first on Windows Blog ."
+  },
+  {
+    "source": "Azure Updates",
+    "titre": "[In preview] Public Preview: AI bot ruleset for Azure Front Door Premium WAF",
+    "lien": "https://azure.microsoft.com/updates?id=581604",
+    "date": "Wed, 18 Nov 2026 18:27:29 Z",
+    "contenu": "Announcing the public preview\nof the AI bot ruleset for Azure Web Application Firewall (WAF) on Azure Front\nDoor Premium. AI crawlers and agents visit your site for different reasons,\nand you may want to allow some but not others. Robots.txt only works wh"
+  },
+  {
+    "source": "Azure Updates",
+    "titre": "Announcing: The new Azure Databricks on Azure Government is now in Beta",
+    "lien": "https://azure.microsoft.com/updates?id=581645",
+    "date": "Wed, 18 Nov 2026 18:01:03 Z",
+    "contenu": "A new Azure Databricks environment is now available in Beta on\nMicrosoft Azure Government. It brings the modern data and AI platform from\nglobal Azure to U.S. public sector agencies and their partners, delivered as a\nfirst-party Azure service. The Beta in"
+  },
+  {
+    "source": "Azure Updates",
+    "titre": "[Launched] Generally Available: Cross-subscription backup for Azure Virtual Machines in Azure Backup",
+    "lien": "https://azure.microsoft.com/updates?id=581048",
+    "date": "Wed, 18 Nov 2026 18:00:04 Z",
+    "contenu": "Azure Backup now supports cross-subscription backup for Azure Virtual Machines, enabling customers to protect VMs using a Recovery Services vault located in a different Azure subscription within the same tenant.This capability allows organizations to cent"
+  },
+  {
+    "source": "Azure Updates",
+    "titre": "[In preview] Public Preview: AI-powered application and database modernization with Modernize CLI",
+    "lien": "https://azure.microsoft.com/updates?id=579943",
+    "date": "Wed, 18 Nov 2026 17:58:45 Z",
+    "contenu": "Modernize CLI brings application and database modernization\ntogether as one connected, agentic journey. It assesses application\narchitecture, dependencies, and cloud readiness while discovering the databases\nthe application relies on and invoking speciali"
+  },
+  {
+    "source": "GitHub Blog",
+    "titre": "The best things in open source are built together",
+    "lien": "https://github.blog/open-source/maintainers/the-best-things-in-open-source-are-built-together/",
+    "date": "Thu, 19 Nov 2026 16:00:00 +0000",
+    "contenu": "Introducing Replica and the Open Source Accessibility Framework, new open source projects for collaboration and inclusion. The post The best things in open source are built together appeared first on The GitHub Blog ."
+  },
+  {
+    "source": "Azure Updates",
+    "titre": "Announcing: Multiparty private offers in Microsoft Marketplace expands to Malaysia and Saudi Arabia",
+    "lien": "https://azure.microsoft.com/updates?id=580700",
+    "date": "Fri, 20 Nov 2026 00:00:14 Z",
+    "contenu": "Multiparty private offers give Microsoft partners a way to procure third-party cloud and AI solutions for customers through Marketplace. Software companies can expand into new markets by working with partners that bring established customer relationships,"
+  },
+  {
+    "source": "Azure Updates",
+    "titre": "[Launched] Generally Available: Soft delete in Azure Compute Gallery",
+    "lien": "https://azure.microsoft.com/updates?id=581907",
+    "date": "Thu, 19 Nov 2026 23:47:55 Z",
+    "contenu": "Soft delete in Azure Compute Gallery is now generally available, so you can recover image versions that were deleted by accident. You can set a retention period of 7 to 365 days. During retention, you can still deploy from soft-deleted images (API version"
+  },
+  {
+    "source": "Azure Updates",
+    "titre": "[In preview] Public Preview: PostgreSQL 19 on Azure Database for PostgreSQL",
+    "lien": "https://azure.microsoft.com/updates?id=574587",
+    "date": "Thu, 19 Nov 2026 23:25:49 Z",
+    "contenu": "You can now try PostgreSQL 19 in public preview on Azure Database for PostgreSQL – Flexible Server in the East Asia region. With this preview, you can provision new PostgreSQL 19 servers through the Azure portal and Azure CLI, enabling you to test major v"
+  },
+  {
+    "source": "Azure Updates",
+    "titre": "[In preview] Public Preview: Zone resilience for Azure VMs",
+    "lien": "https://azure.microsoft.com/updates?id=581254",
+    "date": "Thu, 19 Nov 2026 20:34:19 Z",
+    "contenu": "Zone resilience for Azure VMs, now in public preview, lets you recover an eligible zonal VM in another availability zone in the same region, retaining the existing VM resource and configuration.ZRS managed disks replicate data synchronously across zones b"
+  },
+  {
+    "source": "Azure Updates",
+    "titre": "[In preview] Public Preview: Database Agent for Azure Database for PostgreSQL",
+    "lien": "https://azure.microsoft.com/updates?id=579579",
+    "date": "Thu, 19 Nov 2026 17:25:28 Z",
+    "contenu": "Database Agent helps you detect, understand, and respond to database health and performance issues more quickly in Azure Database for PostgreSQL. It proactively monitors database health to identify issues, brings together database metrics, configuration,"
+  },
+  {
+    "source": "Windows Blog",
+    "titre": "Hybrid intelligence on the Web: Introducing Aion Instruct and Prompt API in Microsoft Edge",
+    "lien": "https://blogs.windows.com/msedgedev/2026/11/19/hybrid-intelligence-on-the-web-introducing-aion-instruct-and-prompt-api-in-microsoft-edge/",
+    "date": "Thu, 19 Nov 2026 23:08:46 +0000",
+    "contenu": "Rapidly evolving AI capabilities are redefining what sites can do for users on the web. With on-device AI in Microsoft The post Hybrid intelligence on the Web: Introducing Aion Instruct and Prompt API in Microsoft Edge appeared first on Windows Blog ."
+  },
+  {
+    "source": "Azure Updates",
+    "titre": "[Launched] Generally Available: Governance policy guidance in Foundry Canvas and VS Code",
+    "lien": "https://azure.microsoft.com/updates?id=581463",
+    "date": "Sat, 21 Nov 2026 00:45:13 Z",
+    "contenu": "Microsoft Foundry governance guidance is now available in Foundry Canvas and the Foundry Toolkit for Visual Studio Code. As developers build agents, both experiences surface relevant policies for agent types, models, toolboxes, and guardrails, with warnin"
+  },
+  {
+    "source": "Azure Updates",
+    "titre": "[In preview] Public Preview: Microsoft Copilot harness support in Foundry Toolkit for VS Code",
+    "lien": "https://azure.microsoft.com/updates?id=581468",
+    "date": "Sat, 21 Nov 2026 00:43:13 Z",
+    "contenu": "Agent Builder in Microsoft Foundry Toolkit for Visual Studio Code supports prompt agents that use the Microsoft Copilot harness in public preview. Developers can configure tools and skills, edit local YAML definitions, deploy changes to Foundry, and run d"
+  },
+  {
+    "source": "Azure Updates",
+    "titre": "Retirement: Support for Azure Functions OpenAI Extension ends on April 20, 2027",
+    "lien": "https://azure.microsoft.com/updates?id=579952",
+    "date": "Fri, 20 Nov 2026 23:16:31 Z",
+    "contenu": "Support for Azure Functions OpenAI extension will end on April 20, 2027. Please migrate to OpenAI, Microsoft Foundry, or Azure AI Search SDKs directly, depending on your scenario, by that date.   Until you migrate to the appropriate scenario SDK, .NET app"
+  },
+  {
+    "source": "Azure Updates",
+    "titre": "[In preview] Public Preview: Programmed Training in Microsoft Foundry",
+    "lien": "https://azure.microsoft.com/updates?id=581713",
+    "date": "Fri, 20 Nov 2026 22:58:28 Z",
+    "contenu": "Programmed Training, an API for building your own post-training loop over open-weight models, is available in public preview in Microsoft Foundry. Access is available by request through the preview sign-up form.Managed training jobs work well when you onl"
+  },
+  {
+    "source": "Azure Updates",
+    "titre": "[In preview] Public Preview: Multi-turn evaluation in Microsoft Foundry",
+    "lien": "https://azure.microsoft.com/updates?id=581746",
+    "date": "Fri, 20 Nov 2026 22:56:51 Z",
+    "contenu": "Multi-turn evaluation is now in public preview in Microsoft Foundry. You can assess complete agent conversations against your quality standards, not only individual responses.A response can look correct on its own and still be part of a conversation that"
+  },
+  {
+    "source": "Azure Updates",
+    "titre": "[In preview] Public Preview: Azure Firewall for Containers",
+    "lien": "https://azure.microsoft.com/updates?id=581963",
+    "date": "Fri, 20 Nov 2026 20:05:17 Z",
+    "contenu": "Azure Firewall for Containers\nextends Azure Firewall protection to containerized workloads, providing a\ncentralized approach to securing network traffic for container environments.\nCustomers can use Azure Firewall capabilities as part of their container n"
+  },
+  {
+    "source": "Azure Updates",
+    "titre": "[Launched] Generally Available: Azure Cobalt 200 Arm-based Dpsv7, Dplsv7, Epsv7, Mpsv4, and Lpsv5-series Virtual Machines",
+    "lien": "https://azure.microsoft.com/updates?id=564451",
+    "date": "Tue, 02 Jun 2026 21:00:30 Z",
+    "contenu": "The general purpose Dpsv7 and Dplsv7, memory-optimized Epsv7, high-memory Mpsv4, and dense storage Lpsv5 VMs are now generally available. These virtual machines deliver significant enhancements over the previous generation Cobalt 100 VMs, offering improve"
+  },
+  {
+    "source": "Microsoft Security Blog",
+    "titre": "Microsoft named a Leader in the 2026 Gartner® Magic Quadrant™ for SIEM",
+    "lien": "https://www.microsoft.com/en-us/security/blog/2026/11/20/microsoft-named-a-leader-in-the-2026-gartner-magic-quadrant-for-siem/",
+    "date": "Fri, 20 Nov 2026 17:00:00 +0000",
+    "contenu": "We're honored that Microsoft has once again been recognized as a Leader in the 2026 Gartner® Magic Quadrant™ for Security Information and Event Management (SIEM). The post Microsoft named a Leader in the 2026 Gartner® Magic Quadrant™ for SIEM appeared first on Microsoft Security Blog ."
+  },
+  {
+    "source": "Windows Blog",
+    "titre": "Announcing new builds for 20 November 2026",
+    "lien": "https://blogs.windows.com/windows-insider/2026/11/20/announcing-new-builds-for-20-november-2026/",
+    "date": "Fri, 20 Nov 2026 18:05:27 +0000",
+    "contenu": "Hello Windows Insiders, Today, we’re releasing new Windows 11 Insider Preview builds to the Beta and Experimental channels. New builds this week Select your channel below to view its release notes: Beta: Announcing new builds for 20 November 2026 appeared first on Windows Blog ."
+  },
+  {
+    "source": "Azure Updates",
+    "titre": "[In preview] Public Preview: Azure Database for PostgreSQL enhanced Burstable tier (Basv2)",
+    "lien": "https://azure.microsoft.com/updates?id=574535",
+    "date": "Mon, 23 Nov 2026 18:09:39 Z",
+    "contenu": "Enhanced Burstable tier (Basv2) builds on the existing burstable model with improved performance predictability and more efficient burst utilization, delivering a better cost-performance balance. Now you can run steady workloads more economically while au"
+  },
+  {
+    "source": "Azure Updates",
+    "titre": "[Launched] Generally Available: WAF Insights for Azure Front Door",
+    "lien": "https://azure.microsoft.com/updates?id=579285",
+    "date": "Mon, 23 Nov 2026 18:01:19 Z",
+    "contenu": "WAF Insights is now generally available for Azure Front Door Web Application Firewall (WAF). WAF Insights is a built-in experience in the WAF policy that brings WAF logs and metrics together in interactive dashboards, so you can investigate blocked reques"
+  },
+  {
+    "source": "Microsoft Developer Blog",
+    "titre": "Do AI coding agents struggle with non-REST APIs?",
+    "lien": "https://devblogs.microsoft.com/blog/do-ai-coding-agents-struggle-with-non-rest-apis/",
+    "date": "Mon, 23 Nov 2026 10:25:28 +0000",
+    "contenu": "Should your next API be REST, or something else? And which one will AI coding agents handle best? We tested REST, POST-only and RPC-style APIs with six models across 1,356 runs, and what decided whether agents succeeded had nothing to do with API style. The post Do AI coding agents struggle with non-REST APIs? appeared first on Microsoft for Developers ."
+  },
+  {
+    "source": "Azure Updates",
+    "titre": "[Launched] Generally Available: Azure Site Recovery support for zonal disaster recovery for Ultra disks",
+    "lien": "https://azure.microsoft.com/updates?id=582171",
+    "date": "Tue, 24 Nov 2026 17:48:22 Z",
+    "contenu": "Azure Site Recovery now supports Zone-to-Zone Disaster\nRecovery (Zonal DR) for Azure Ultra disks. Customers can protect\nperformance-intensive virtual machines across Availability Zones against zonal\ndisruptions by replication and recovering them to anothe"
+  },
+  {
+    "source": "Azure Updates",
+    "titre": "[In preview] Public Preview: Optimize agents from insights in Foundry Agent Service",
+    "lien": "https://azure.microsoft.com/updates?id=581483",
+    "date": "Tue, 24 Nov 2026 16:52:07 Z",
+    "contenu": "Optimization from insights is in public preview in Foundry Agent Service. In the Foundry portal, start from an eligible insight in a prompt-agent trace to generate and evaluate candidate changes to the agent's instructions and function-calling tool descri"
+  },
+  {
+    "source": "Azure Updates",
+    "titre": "[In preview] Public Preview: Govern MCP tools with your own gateway in Microsoft Foundry Agent Service",
+    "lien": "https://azure.microsoft.com/updates?id=581498",
+    "date": "Tue, 24 Nov 2026 16:50:47 Z",
+    "contenu": "In public preview, Microsoft Foundry Agent Service lets you route MCP tool traffic through existing AI Gateway or Azure API Management endpoints that your organization manages. Configure the MCP route in the gateway first, then enter the gateway-routed en"
+  },
+  {
+    "source": "Azure Updates",
+    "titre": "[Launched] Generally Available: Use Azure Storage permissions in Azure AI Search and Foundry IQ",
+    "lien": "https://azure.microsoft.com/updates?id=581303",
+    "date": "Tue, 24 Nov 2026 16:49:39 Z",
+    "contenu": "Azure AI Search and Foundry IQ in Microsoft Foundry can use supported Azure Storage permissions to control access to search results.Once configured, search applications and AI agents return content based on each user's access. This reduces the need to cre"
+  },
+  {
+    "source": "Azure Updates",
+    "titre": "[In preview] Public Preview: Native A2A passthrough for hosted agents in Foundry Agent Service",
+    "lien": "https://azure.microsoft.com/updates?id=581313",
+    "date": "Tue, 24 Nov 2026 16:48:25 Z",
+    "contenu": "Bring your existing Agent2Agent (A2A) agents to Agent Service without a protocol conversion layer.Previously, Agent Service converted incoming A2A requests to the Responses protocol. With A2A passthrough, Agent Service forwards native A2A requests directl"
+  },
+  {
+    "source": "Azure Updates",
+    "titre": "[In preview] Public Preview: Azure Developer CLI extension for Azure Document Intelligence and Content Understanding in Foundry Tools",
+    "lien": "https://azure.microsoft.com/updates?id=581318",
+    "date": "Tue, 24 Nov 2026 16:45:59 Z",
+    "contenu": "Within Microsoft Foundry, use azd ai cu commands to analyze documents with Azure Document Intelligence and Content Understanding in Foundry Tools. The extension for Azure Developer CLI (azd) can save analysis results as Markdown or JSON.You can start with"
+  },
+  {
+    "source": "Azure Updates",
+    "titre": "[In preview] Public Preview: Cost controls for model and agent spending in Microsoft Foundry",
+    "lien": "https://azure.microsoft.com/updates?id=581323",
+    "date": "Tue, 24 Nov 2026 16:43:40 Z",
+    "contenu": "Within Microsoft Foundry, cost controls set a spending or token budget for a Foundry resource or project. When usage reaches a threshold that you set, a cost control sends an alert through Azure Event Grid or blocks new requests.You can apply a budget to"
+  },
+  {
+    "source": "Azure Updates",
+    "titre": "[In preview] Public Preview: Central governance of hosted-agent outbound domains in Foundry Agent Service",
+    "lien": "https://azure.microsoft.com/updates?id=581328",
+    "date": "Tue, 24 Nov 2026 16:42:20 Z",
+    "contenu": "Administrators can use Azure Policy to govern outbound destinations for hosted agents in Foundry Agent Service. Agent authors configure and attach a compliant egress policy before creating an agent version. The egress policy then controls outbound request"
+  },
+  {
+    "source": "Azure Updates",
+    "titre": "[In preview] Public Preview: Enterprise Knowledge Graph in Foundry IQ",
+    "lien": "https://azure.microsoft.com/updates?id=581333",
+    "date": "Mon, 23 Nov 2026 21:16:32 Z",
+    "contenu": "Foundry IQ adds Enterprise Knowledge Graph as a knowledge source for questions that depend on relationships across your content.During indexing, it extracts entities and relationships from unstructured content, guided by an ontology you provide. Agents ca"
+  },
+  {
+    "source": "Azure Updates",
+    "titre": "[In preview] Public Preview: Updated Guardrails experience in Microsoft Foundry",
+    "lien": "https://azure.microsoft.com/updates?id=581338",
+    "date": "Mon, 23 Nov 2026 21:15:04 Z",
+    "contenu": "In Microsoft Foundry, Guardrails helps developers configure runtime safety controls for agents, including classifiers, deterministic rules, and LLM-based judges.When an administrator policy requires controls for a project, Guardrails surfaces those requir"
   }
 ]

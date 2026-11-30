@@ -1076,6 +1076,141 @@
   },
   {
     "article": {
+      "source": "Azure Updates",
+      "titre": "Announcing: The new Azure Databricks on Azure Government is now in Beta",
+      "lien": "https://azure.microsoft.com/updates?id=581645",
+      "date": "Wed, 18 Nov 2026 18:01:03 Z",
+      "contenu": "A new Azure Databricks environment is now available in Beta on\nMicrosoft Azure Government. It brings the modern data and AI platform from\nglobal Azure to U.S. public sector agencies and their partners, delivered as a\nfirst-party Azure service. The Beta in"
+    },
+    "decision": {
+      "important": true,
+      "score": 7,
+      "raison": "L'article annonce un nouveau service Azure Databricks en version beta sur Azure Government, ce qui est pertinent pour les clients publics et peut être utilisé pour conseiller et vendre des solutions Azure aux agences gouvernementales.",
+      "resume": "Azure Databricks est désormais disponible en version beta sur Azure Government, offrant aux agences publiques et à leurs partenaires une plateforme moderne de données et d'IA, similaire à celle disponible sur le cloud Azure global, mais adaptée aux exigences du secteur public américain."
+    }
+  },
+  {
+    "article": {
+      "source": "Azure Updates",
+      "titre": "[In preview] Public Preview: AI-powered application and database modernization with Modernize CLI",
+      "lien": "https://azure.microsoft.com/updates?id=579943",
+      "date": "Wed, 18 Nov 2026 17:58:45 Z",
+      "contenu": "Modernize CLI brings application and database modernization\ntogether as one connected, agentic journey. It assesses application\narchitecture, dependencies, and cloud readiness while discovering the databases\nthe application relies on and invoking speciali"
+    },
+    "decision": {
+      "important": true,
+      "score": 7,
+      "raison": "Il s'agit d'un nouveau produit Azure (Modernize CLI) utilisant l'IA pour la modernisation d'applications et de bases de données, ce qui peut être vendu ou recommandé aux clients.",
+      "resume": "Modernize CLI est un outil en prévisualisation qui combine l'analyse d'architecture d'application, la découverte des dépendances et la préparation au cloud, tout en intégrant l'IA pour automatiser la modernisation des bases de données. Il offre une approche unifiée et agentique pour migrer et optimiser les applications vers Azure."
+    }
+  },
+  {
+    "article": {
+      "source": "Azure Updates",
+      "titre": "Announcing: Multiparty private offers in Microsoft Marketplace expands to Malaysia and Saudi Arabia",
+      "lien": "https://azure.microsoft.com/updates?id=580700",
+      "date": "Fri, 20 Nov 2026 00:00:14 Z",
+      "contenu": "Multiparty private offers give Microsoft partners a way to procure third-party cloud and AI solutions for customers through Marketplace. Software companies can expand into new markets by working with partners that bring established customer relationships,"
+    },
+    "decision": {
+      "important": true,
+      "score": 7,
+      "raison": "Nouvelle fonctionnalité de Marketplace qui ouvre de nouveaux marchés pour les partenaires, utile pour conseiller les clients et vendre des solutions tierces.",
+      "resume": "Microsoft étend les offres privées multipartenaires dans le Marketplace à la Malaisie et à l'Arabie Saoudite, permettant aux partenaires de proposer des solutions cloud et IA tierces à leurs clients dans ces régions. Cela ouvre de nouvelles opportunités de vente et de conseil pour les équipes commerciales."
+    }
+  },
+  {
+    "article": {
+      "source": "Azure Updates",
+      "titre": "[In preview] Public Preview: Zone resilience for Azure VMs",
+      "lien": "https://azure.microsoft.com/updates?id=581254",
+      "date": "Thu, 19 Nov 2026 20:34:19 Z",
+      "contenu": "Zone resilience for Azure VMs, now in public preview, lets you recover an eligible zonal VM in another availability zone in the same region, retaining the existing VM resource and configuration.ZRS managed disks replicate data synchronously across zones b"
+    },
+    "decision": {
+      "important": true,
+      "score": 7,
+      "raison": "Nouvelle fonctionnalité majeure d'Azure (résilience de zone) qui peut être utilisée pour conseiller les clients sur la haute disponibilité et la continuité des services.",
+      "resume": "Azure lance en aperçu public la résilience de zone pour les machines virtuelles. Cette fonctionnalité permet de récupérer une VM dans une autre zone de disponibilité de la même région tout en conservant la configuration et les ressources existantes, grâce à la réplication synchronisée des disques gérés ZRS."
+    }
+  },
+  {
+    "article": {
+      "source": "Azure Updates",
+      "titre": "[In preview] Public Preview: Microsoft Copilot harness support in Foundry Toolkit for VS Code",
+      "lien": "https://azure.microsoft.com/updates?id=581468",
+      "date": "Sat, 21 Nov 2026 00:43:13 Z",
+      "contenu": "Agent Builder in Microsoft Foundry Toolkit for Visual Studio Code supports prompt agents that use the Microsoft Copilot harness in public preview. Developers can configure tools and skills, edit local YAML definitions, deploy changes to Foundry, and run d"
+    },
+    "decision": {
+      "important": true,
+      "score": 7,
+      "raison": "Annonce une nouvelle fonctionnalité Copilot dans le Foundry Toolkit, relevant de l'IA Microsoft et pouvant être utilisée pour conseiller les clients sur les capacités d'automatisation et d'IA.",
+      "resume": "Microsoft introduit en aperçu public le support du harness Copilot dans le Foundry Toolkit pour Visual Studio Code. Les développeurs peuvent créer des agents prompt, configurer des outils et compétences, éditer des définitions YAML locales, déployer sur Foundry et exécuter des changements, ouvrant ainsi de nouvelles possibilités d'automatisation et d'IA dans leurs projets."
+    }
+  },
+  {
+    "article": {
+      "source": "Azure Updates",
+      "titre": "[Launched] Generally Available: Azure Cobalt 200 Arm-based Dpsv7, Dplsv7, Epsv7, Mpsv4, and Lpsv5-series Virtual Machines",
+      "lien": "https://azure.microsoft.com/updates?id=564451",
+      "date": "Tue, 02 Jun 2026 21:00:30 Z",
+      "contenu": "The general purpose Dpsv7 and Dplsv7, memory-optimized Epsv7, high-memory Mpsv4, and dense storage Lpsv5 VMs are now generally available. These virtual machines deliver significant enhancements over the previous generation Cobalt 100 VMs, offering improve"
+    },
+    "decision": {
+      "important": true,
+      "score": 7,
+      "raison": "Annonce d'un nouveau type de machines virtuelles Azure, ce qui constitue un nouveau produit pouvant être vendu et conseillé aux clients.",
+      "resume": "Azure a rendu disponibles en production les séries de machines virtuelles Cobalt 200 basées sur ARM : Dpsv7, Dplsv7, Epsv7, Mpsv4 et Lpsv5. Ces VM offrent des améliorations significatives par rapport à la génération précédente, notamment en performance, mémoire et stockage, ce qui peut intéresser les clients à la recherche de solutions cloud plus efficaces."
+    }
+  },
+  {
+    "article": {
+      "source": "Azure Updates",
+      "titre": "[Launched] Generally Available: WAF Insights for Azure Front Door",
+      "lien": "https://azure.microsoft.com/updates?id=579285",
+      "date": "Mon, 23 Nov 2026 18:01:19 Z",
+      "contenu": "WAF Insights is now generally available for Azure Front Door Web Application Firewall (WAF). WAF Insights is a built-in experience in the WAF policy that brings WAF logs and metrics together in interactive dashboards, so you can investigate blocked reques"
+    },
+    "decision": {
+      "important": true,
+      "score": 7,
+      "raison": "Nouvelle fonctionnalité majeure pour Azure Front Door (WAF Insights) qui peut être utilisée pour conseiller les clients sur la sécurité web.",
+      "resume": "WAF Insights est désormais disponible en général pour Azure Front Door Web Application Firewall. Cette fonctionnalité intègre les journaux et métriques WAF dans des tableaux de bord interactifs, permettant aux utilisateurs d’investiguer facilement les requêtes bloquées et d’analyser les tendances de sécurité."
+    }
+  },
+  {
+    "article": {
+      "source": "Azure Updates",
+      "titre": "[Launched] Generally Available: Azure Site Recovery support for zonal disaster recovery for Ultra disks",
+      "lien": "https://azure.microsoft.com/updates?id=582171",
+      "date": "Tue, 24 Nov 2026 17:48:22 Z",
+      "contenu": "Azure Site Recovery now supports Zone-to-Zone Disaster\nRecovery (Zonal DR) for Azure Ultra disks. Customers can protect\nperformance-intensive virtual machines across Availability Zones against zonal\ndisruptions by replication and recovering them to anothe"
+    },
+    "decision": {
+      "important": true,
+      "score": 7,
+      "raison": "Nouvelle fonctionnalité majeure d'Azure Site Recovery qui améliore la résilience des disques Ultra, utile pour conseiller les clients sur la protection des VM critiques.",
+      "resume": "Azure Site Recovery a ajouté la prise en charge du zonal disaster recovery (Zonal DR) pour les disques Ultra. Cela permet aux clients de protéger et de récupérer des machines virtuelles à haute performance entre les zones de disponibilité, renforçant ainsi la continuité d'activité contre les pannes zonales."
+    }
+  },
+  {
+    "article": {
+      "source": "Azure Updates",
+      "titre": "[In preview] Public Preview: Cost controls for model and agent spending in Microsoft Foundry",
+      "lien": "https://azure.microsoft.com/updates?id=581323",
+      "date": "Tue, 24 Nov 2026 16:43:40 Z",
+      "contenu": "Within Microsoft Foundry, cost controls set a spending or token budget for a Foundry resource or project. When usage reaches a threshold that you set, a cost control sends an alert through Azure Event Grid or blocks new requests.You can apply a budget to"
+    },
+    "decision": {
+      "important": true,
+      "score": 7,
+      "raison": "Annonce d’une nouvelle fonctionnalité majeure (contrôle de coûts) dans le produit Azure Foundry, qui est un service récent de Microsoft et peut être exploité pour conseiller les clients sur la gestion des dépenses.",
+      "resume": "Microsoft Foundry introduit un contrôle de coûts en prévisualisation, permettant de fixer un budget de dépenses ou de jetons pour une ressource ou un projet. Lorsqu’un seuil est atteint, un alert est envoyé via Azure Event Grid ou les nouvelles requêtes sont bloquées. Cette fonctionnalité aide à surveiller et limiter les coûts d’utilisation de Foundry."
+    }
+  },
+  {
+    "article": {
       "source": "Microsoft 365 Blog",
       "titre": "ESPC 2026 is coming to Amsterdam: Bringing Microsoft and the community together",
       "lien": "https://www.microsoft.com/en-us/microsoft-365/blog/2026/09/10/espc-2026-is-coming-to-amsterdam-bringing-microsoft-and-the-community-together/",
@@ -1359,6 +1494,81 @@
       "score": 6,
       "raison": "L'article présente Microsoft Perception, un nouveau produit de sécurité, ce qui peut aider l'équipe à conseiller les clients sur les solutions de protection avancées.",
       "resume": "Microsoft Perception est une nouvelle plateforme de sécurité qui intègre l’IA pour protéger les agents et les environnements numériques. Elle fait partie d’un nouveau « cyber stack » conçu pour défendre contre les menaces émergentes et sécuriser les actifs numériques des organisations."
+    }
+  },
+  {
+    "article": {
+      "source": "Windows Blog",
+      "titre": "Enterprise Deployment of Governed Agents on Windows",
+      "lien": "https://blogs.windows.com/windowsdeveloper/2026/11/17/enterprise-deployment-of-governed-agents-on-windows/",
+      "date": "Tue, 17 Nov 2026 18:15:01 +0000",
+      "contenu": "As AI agents become more capable, they promise substantial productivity gains across enterprise workflows. At the same time, they can collapse familiar execution boundaries and introduce new risk paths—from agent to human, agent to agent, agent to The post Enterprise Deployment of Governed Agents on Windows appeared first on Windows Blog ."
+    },
+    "decision": {
+      "important": true,
+      "score": 6,
+      "raison": "L’article introduit une nouvelle fonctionnalité d’IA (agents gouvernés) qui peut influencer la vente et le conseil sur les solutions Microsoft 365 et Azure, notamment en matière de gouvernance et de sécurité des agents IA.",
+      "resume": "Microsoft présente la possibilité de déployer des agents IA gouvernés sur Windows, offrant des gains de productivité tout en introduisant des mécanismes de contrôle pour limiter les risques liés aux interactions entre agents et humains. Cette avancée ouvre de nouvelles perspectives pour les entreprises cherchant à intégrer l’IA dans leurs flux de travail tout en assurant conformité et sécurité."
+    }
+  },
+  {
+    "article": {
+      "source": "Azure Updates",
+      "titre": "[Launched] Generally Available: Cross-subscription backup for Azure Virtual Machines in Azure Backup",
+      "lien": "https://azure.microsoft.com/updates?id=581048",
+      "date": "Wed, 18 Nov 2026 18:00:04 Z",
+      "contenu": "Azure Backup now supports cross-subscription backup for Azure Virtual Machines, enabling customers to protect VMs using a Recovery Services vault located in a different Azure subscription within the same tenant.This capability allows organizations to cent"
+    },
+    "decision": {
+      "important": true,
+      "score": 6,
+      "raison": "Nouvelle fonctionnalité Azure Backup qui permet la sauvegarde inter‑abonnements, utile pour conseiller les clients sur la protection de leurs VM.",
+      "resume": "Azure Backup a introduit la prise en charge de la sauvegarde inter‑abonnements pour les machines virtuelles Azure. Cela permet aux organisations de protéger leurs VM en utilisant un coffre de services de récupération situé dans un abonnement différent mais appartenant au même locataire. Cette amélioration facilite la gestion centralisée des sauvegardes et peut être un argument de vente pour les clients ayant des environnements multi‑abonnements."
+    }
+  },
+  {
+    "article": {
+      "source": "Azure Updates",
+      "titre": "[In preview] Public Preview: Database Agent for Azure Database for PostgreSQL",
+      "lien": "https://azure.microsoft.com/updates?id=579579",
+      "date": "Thu, 19 Nov 2026 17:25:28 Z",
+      "contenu": "Database Agent helps you detect, understand, and respond to database health and performance issues more quickly in Azure Database for PostgreSQL. It proactively monitors database health to identify issues, brings together database metrics, configuration,"
+    },
+    "decision": {
+      "important": true,
+      "score": 6,
+      "raison": "Nouvelle fonctionnalité de surveillance pour Azure Database for PostgreSQL, utile pour conseiller les clients sur la performance et la santé des bases de données.",
+      "resume": "Azure lance en prévisualisation Database Agent, un outil qui surveille proactivement la santé et les performances des bases de données PostgreSQL hébergées sur Azure. Il centralise les métriques et les configurations pour aider à détecter et résoudre rapidement les problèmes."
+    }
+  },
+  {
+    "article": {
+      "source": "Azure Updates",
+      "titre": "[In preview] Public Preview: Azure Firewall for Containers",
+      "lien": "https://azure.microsoft.com/updates?id=581963",
+      "date": "Fri, 20 Nov 2026 20:05:17 Z",
+      "contenu": "Azure Firewall for Containers\nextends Azure Firewall protection to containerized workloads, providing a\ncentralized approach to securing network traffic for container environments.\nCustomers can use Azure Firewall capabilities as part of their container n"
+    },
+    "decision": {
+      "important": true,
+      "score": 6,
+      "raison": "Nouvelle fonctionnalité Azure Firewall adaptée aux conteneurs, utile pour conseiller les clients sur la sécurité des workloads conteneurisés.",
+      "resume": "Azure Firewall for Containers permet d'étendre la protection du pare-feu Azure aux environnements conteneurisés, offrant une approche centralisée pour sécuriser le trafic réseau des conteneurs. Cette fonctionnalité est encore en prévisualisation publique."
+    }
+  },
+  {
+    "article": {
+      "source": "Azure Updates",
+      "titre": "[In preview] Public Preview: Azure Database for PostgreSQL enhanced Burstable tier (Basv2)",
+      "lien": "https://azure.microsoft.com/updates?id=574535",
+      "date": "Mon, 23 Nov 2026 18:09:39 Z",
+      "contenu": "Enhanced Burstable tier (Basv2) builds on the existing burstable model with improved performance predictability and more efficient burst utilization, delivering a better cost-performance balance. Now you can run steady workloads more economically while au"
+    },
+    "decision": {
+      "important": true,
+      "score": 6,
+      "raison": "Nouvelle amélioration du tier Burstable pour Azure Database for PostgreSQL, ce qui peut influencer les recommandations de solutions Azure aux clients.",
+      "resume": "Azure propose une version améliorée du tier Burstable (Basv2) pour Azure Database for PostgreSQL, offrant une meilleure prévisibilité des performances et une utilisation plus efficace des ressources. Cette mise à jour permet aux clients de gérer des charges de travail constantes de manière plus économique, tout en bénéficiant d'un meilleur équilibre coût-performance."
     }
   }
 ]
