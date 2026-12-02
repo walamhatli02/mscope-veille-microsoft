@@ -4040,5 +4040,131 @@
     "lien": "https://github.blog/security/vulnerability-research/private-vulnerability-reporting-is-reshaping-open-source-security-on-github/",
     "date": "2026-11-30T16:00:00+00:00",
     "contenu": "More repositories are opening a private channel for vulnerability reports—and researchers are using it at record scale. Here’s what the data tells us about adoption, response times, advisory metadata, and the work ahead. The post Private vulnerability reporting is reshaping open source security on GitHub appeared first on The GitHub Blog ."
+  },
+  {
+    "source": "Azure Updates",
+    "titre": "[Launched] Generally Available: Azure Database for MySQL Flexible Server in India South Central",
+    "lien": "https://azure.microsoft.com/updates?id=582081",
+    "date": "2026-12-01T17:26:20+00:00",
+    "contenu": "Azure Database for MySQL Flexible Server is now generally available in the new India South Central Azure region. Customers in India get a new in-country region to place managed MySQL workloads closer to their users, with more options for data residency an"
+  },
+  {
+    "source": "Azure Updates",
+    "titre": "[In preview] Public Preview: PITR Immutability",
+    "lien": "https://azure.microsoft.com/updates?id=582185",
+    "date": "2026-11-30T22:16:45+00:00",
+    "contenu": "PITR Immutability enhances data protection in Azure Database for PostgreSQL by preventing point-in-time recovery backups from being deleted or modified during the configured retention period, helping ensure your backups remain available when you need them"
+  },
+  {
+    "source": "Azure Updates",
+    "titre": "[Launched] Generally Available: Support for Up to Four Geo-Replicas with Hyperscale",
+    "lien": "https://azure.microsoft.com/updates?id=582195",
+    "date": "2026-11-30T21:03:47+00:00",
+    "contenu": "Azure SQL Database Hyperscale now supports up to four geo-replicas to provide more flexibility for disaster recovery, regional scale-out, and migration scenarios.Learn\nmore."
+  },
+  {
+    "source": "Azure Updates",
+    "titre": "[Launched] Generally Available: Major Version Upgrade Validation for 8.0 to 8.4 – Azure Database for MySQL",
+    "lien": "https://azure.microsoft.com/updates?id=582067",
+    "date": "2026-11-30T19:59:11+00:00",
+    "contenu": "Adds validation to major version upgrades from MySQL 8.0 to 8.4 so problems are caught before the upgrade starts, not during it. The checks look for things 8.4 no longer supports, such as removed or changed server parameters, the mysql_native_password aut"
+  },
+  {
+    "source": "Azure Updates",
+    "titre": "[In preview] Public Preview: IPv6 support for Azure Storage",
+    "lien": "https://azure.microsoft.com/updates?id=582247",
+    "date": "2026-11-30T19:57:41+00:00",
+    "contenu": "Azure\nStorage now supports IPv6 in public preview in all public Azure regions. You\ncan publish dedicated IPv6 endpoints for your storage accounts, so\nIPv6-capable applications and devices can connect natively without translation\ngateways or proxies. Your"
+  },
+  {
+    "source": "Microsoft Security Blog",
+    "titre": "Threat actors use AI-assisted framework to target Linux systems",
+    "lien": "https://www.microsoft.com/en-us/security/blog/2026/12/01/threat-actors-use-ai-assisted-framework-to-target-linux-systems-cyberstrike/",
+    "date": "2026-12-01T22:34:57+00:00",
+    "contenu": "Learn how AI-assisted attacks accelerated Linux server intrusions, and how defenders can detect, contain, and mitigate similar activity. The post Threat actors use AI-assisted framework to target Linux systems appeared first on Microsoft Security Blog ."
+  },
+  {
+    "source": "Microsoft Security Blog",
+    "titre": "Microsoft named a Leader in the first-ever Gartner® Magic Quadrant™ for Integrated Security Operations Center Systems",
+    "lien": "https://www.microsoft.com/en-us/security/blog/2026/12/01/microsoft-named-a-leader-in-the-first-ever-gartner-magic-quadrant-for-integrated-security-operations-center-systems/",
+    "date": "2026-12-01T17:00:00+00:00",
+    "contenu": "​We’re honored that Microsoft has been named a Leader in the inaugural Gartner® Magic Quadrant™ for Integrated Security Operations Center Systems. The post Microsoft named a Leader in the first-ever Gartner® Magic Quadrant™ for Integrated Security Operations Center Systems appeared first on Microsoft Security Blog ."
+  },
+  {
+    "source": "GitHub Blog",
+    "titre": "More agents, fewer blind spots: Inside GitHub Copilot code review",
+    "lien": "https://blog.github.com/ai-and-ml/github-copilot/more-agents-fewer-blind-spots-inside-github-copilot-code-review/",
+    "date": "2026-11-30T17:30:00+00:00",
+    "contenu": "How Copilot code review combines independent AI reviewers to find more bugs with less noise. The post More agents, fewer blind spots: Inside GitHub Copilot code review appeared first on The GitHub Blog ."
+  },
+  {
+    "source": "GitHub Blog",
+    "titre": "Private vulnerability reporting is reshaping open source security on GitHub",
+    "lien": "https://blog.github.com/security/vulnerability-research/private-vulnerability-reporting-is-reshaping-open-source-security-on-github/",
+    "date": "2026-11-30T16:00:00+00:00",
+    "contenu": "More repositories are opening a private channel for vulnerability reports—and researchers are using it at record scale. Here’s what the data tells us about adoption, response times, advisory metadata, and the work ahead. The post Private vulnerability reporting is reshaping open source security on GitHub appeared first on The GitHub Blog ."
+  },
+  {
+    "source": "GitHub Blog",
+    "titre": "Art of play in the age of AI",
+    "lien": "https://blog.github.com/news-insights/company-news/art-of-play-in-the-age-of-ai/",
+    "date": "2026-11-25T16:00:00+00:00",
+    "contenu": "Now that code ships faster than ever, you have more time to spend on projects just for the fun of it. Here’s what we can learn through that process as developers. The post Art of play in the age of AI appeared first on The GitHub Blog ."
+  },
+  {
+    "source": "GitHub Blog",
+    "titre": "How to choose the next safe step in application modernization",
+    "lien": "https://blog.github.com/ai-and-ml/github-copilot/how-to-choose-the-next-safe-step-in-application-modernization/",
+    "date": "2026-11-25T15:00:00+00:00",
+    "contenu": "Learn how to assess a legacy application, choose a bounded modernization step, and reuse the method with a GitHub Copilot agent skill. The post How to choose the next safe step in application modernization appeared first on The GitHub Blog ."
+  },
+  {
+    "source": "GitHub Blog",
+    "titre": "These are the gifts developers will actually want",
+    "lien": "https://blog.github.com/news-insights/company-news/these-are-the-gifts-developers-will-actually-want/",
+    "date": "2026-11-24T16:00:00+00:00",
+    "contenu": "The developer you’re shopping for hasn’t shared their holiday wish list with you yet? Check out these gifts, plus our Black Friday discount all week long. The post These are the gifts developers will actually want appeared first on The GitHub Blog ."
+  },
+  {
+    "source": "GitHub Blog",
+    "titre": "The best things in open source are built together",
+    "lien": "https://blog.github.com/open-source/maintainers/the-best-things-in-open-source-are-built-together/",
+    "date": "2026-11-19T16:00:00+00:00",
+    "contenu": "Introducing Replica and the Open Source Accessibility Framework, new open source projects for collaboration and inclusion. The post The best things in open source are built together appeared first on The GitHub Blog ."
+  },
+  {
+    "source": "GitHub Blog",
+    "titre": "Maintainers don’t need more AI bug reports. They need fixes.",
+    "lien": "https://blog.github.com/open-source/maintainers/maintainers-dont-need-more-ai-bug-reports-they-need-fixes/",
+    "date": "2026-11-17T18:29:29+00:00",
+    "contenu": "In the Codename MDASH pilot, GitHub and Microsoft turned thousands of raw AI findings into 99 checked, private reports with suggested fixes for six widely used open source projects. Maintainers have already fixed more than half. The post Maintainers don’t need more AI bug reports. They need fixes. appeared first on The GitHub Blog ."
+  },
+  {
+    "source": "GitHub Blog",
+    "titre": "Building the Agent Host Protocol for sessions that continue across devices",
+    "lien": "https://blog.github.com/engineering/engineering-principles/building-the-agent-host-protocol-for-sessions-that-continue-across-devices/",
+    "date": "2026-11-17T18:20:40+00:00",
+    "contenu": "Discover how we built the open Agent Host Protocol to keep your agent sessions accessible across editors, apps, phones, and the cloud. The post Building the Agent Host Protocol for sessions that continue across devices appeared first on The GitHub Blog ."
+  },
+  {
+    "source": "GitHub Blog",
+    "titre": "GitHub availability report: October 2026",
+    "lien": "https://blog.github.com/news-insights/company-news/github-availability-report-october-2026/",
+    "date": "2026-11-13T00:20:16+00:00",
+    "contenu": "In October, we experienced eight incidents that resulted in degraded performance across GitHub services. The post GitHub availability report: October 2026 appeared first on The GitHub Blog ."
+  },
+  {
+    "source": "GitHub Blog",
+    "titre": "Build once, run on any agent: A practical guide to agent skills",
+    "lien": "https://blog.github.com/ai-and-ml/github-copilot/build-once-run-on-any-agent-a-practical-guide-to-agent-skills/",
+    "date": "2026-11-12T22:54:52+00:00",
+    "contenu": "Agent skills capture repeatable engineering work in files teams can review and reuse, while tools, project context, and permissions remain specific to the host that runs them. The post Build once, run on any agent: A practical guide to agent skills appeared first on The GitHub Blog ."
+  },
+  {
+    "source": "Microsoft AI Blog",
+    "titre": "Designing tomorrow’s airport journeys with the help of Microsoft Copilot",
+    "lien": "https://news.microsoft.com/source/emea/features/designing-tomorrows-airport-journeys-with-the-help-of-microsoft-copilot/",
+    "date": "2026-12-01T20:48:14+00:00",
+    "contenu": "The post Designing tomorrow’s airport journeys with the help of Microsoft Copilot appeared first on Source ."
   }
 ]
