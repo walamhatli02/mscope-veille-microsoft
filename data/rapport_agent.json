@@ -1601,6 +1601,21 @@
   },
   {
     "article": {
+      "source": "GitHub Blog",
+      "titre": "Copilot Fusion: #1 among coding agents, at one-third the cost",
+      "lien": "https://blog.github.com/ai-and-ml/copilot-fusion-1-among-coding-agents-at-one-third-the-cost/",
+      "date": "2026-12-07T16:54:29+00:00",
+      "contenu": "Copilot Fusion chooses the models, workflow, and reasoning effort for every turn of an agentic coding task. Here's how we built it, and how it ranked first on the Artificial Analysis Coding Agent Index. The post Copilot Fusion: #1 among coding agents, at one-third the cost appeared first on The GitHub Blog ."
+    },
+    "decision": {
+      "important": true,
+      "score": 7,
+      "raison": "Copilot Fusion est une évolution de la technologie Copilot de Microsoft, un produit clé pour les développeurs et donc pertinent pour la vente de licences Microsoft 365 et Azure.",
+      "resume": "Copilot Fusion est un nouvel agent de codage qui choisit automatiquement les modèles, le flux de travail et l'effort de raisonnement pour chaque étape d'une tâche de codage. Il a été développé par GitHub (propriété de Microsoft) et a obtenu la première place sur l'Artificial Analysis Coding Agent Index, tout en étant trois fois moins cher que ses concurrents."
+    }
+  },
+  {
+    "article": {
       "source": "Microsoft 365 Blog",
       "titre": "ESPC 2026 is coming to Amsterdam: Bringing Microsoft and the community together",
       "lien": "https://www.microsoft.com/en-us/microsoft-365/blog/2026/09/10/espc-2026-is-coming-to-amsterdam-bringing-microsoft-and-the-community-together/",

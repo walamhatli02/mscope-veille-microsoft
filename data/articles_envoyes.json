@@ -4292,5 +4292,33 @@
     "lien": "https://blogs.windows.com/windows-insider/2026/12/04/announcing-new-builds-for-4-december-2026/",
     "date": "2026-12-04T18:05:50+00:00",
     "contenu": "Hello Windows Insiders, Today, we’re releasing new Windows 11 Insider Preview builds to the Beta and Experimental channels. New builds this week Select your channel below to view its release notes: Beta: Announcing new builds for 4 December 2026 appeared first on Windows Blog ."
+  },
+  {
+    "source": "Azure Updates",
+    "titre": "[Launched] Generally Available: Post-quantum TLS key exchange for Azure App Service and Azure Functions",
+    "lien": "https://azure.microsoft.com/updates?id=582748",
+    "date": "2026-12-07T18:20:41+00:00",
+    "contenu": "Azure App Service and Azure Functions are rolling out post-quantum TLS protection in public Azure. Compatible TLS 1.3 clients automatically negotiate the hybrid X25519MLKEM768 key exchange, combining classical X25519 with post-quantum ML-KEM-768.The rollo"
+  },
+  {
+    "source": "Azure Updates",
+    "titre": "[In preview] Public Preview: Submit Databricks support cases directly from Azure Databricks workspaces",
+    "lien": "https://azure.microsoft.com/updates?id=582502",
+    "date": "2026-12-07T17:34:29+00:00",
+    "contenu": "Customers who meet the prerequisites\ncan now open a support case with Databricks directly from their Azure\nDatabricks workspace, using the Get support form. The feature is in Public\nPreview and is currently available in global Azure public regions only. T"
+  },
+  {
+    "source": "Azure Updates",
+    "titre": "[Launched] Generally Available: Terraform support for Azure HorizonDB",
+    "lien": "https://azure.microsoft.com/updates?id=578291",
+    "date": "2026-12-07T16:52:26+00:00",
+    "contenu": "Azure HorizonDB adds native support in the Azure Provider for Terraform, enabling you to provision and manage HorizonDB resources using declarative infrastructure-as-code workflows.  With this support, you can:  Define supported Azure HorizonDB resources"
+  },
+  {
+    "source": "GitHub Blog",
+    "titre": "Copilot Fusion: #1 among coding agents, at one-third the cost",
+    "lien": "https://blog.github.com/ai-and-ml/copilot-fusion-1-among-coding-agents-at-one-third-the-cost/",
+    "date": "2026-12-07T16:54:29+00:00",
+    "contenu": "Copilot Fusion chooses the models, workflow, and reasoning effort for every turn of an agentic coding task. Here's how we built it, and how it ranked first on the Artificial Analysis Coding Agent Index. The post Copilot Fusion: #1 among coding agents, at one-third the cost appeared first on The GitHub Blog ."
   }
 ]
