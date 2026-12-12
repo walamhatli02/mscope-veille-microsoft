@@ -4432,5 +4432,19 @@
     "lien": "https://blogs.windows.com/msedgedev/2026/12/10/making-the-web-a-better-place-to-discover-and-install-apps/",
     "date": "2026-12-10T17:31:13+00:00",
     "contenu": "The web is a great platform for building, discovering, and using applications. That's why we've been working with the Chromium open-source community to make web app installation simpler and more flexible. We're excited to announce a new feature, ava The post Making the web a better place to discover and install apps appeared first on Windows Blog ."
+  },
+  {
+    "source": "Microsoft Security Blog",
+    "titre": "ShadowWraith & FrostyMorph: Reverse engineering Secret Blizzard’s .NET arsenal",
+    "lien": "https://www.microsoft.com/en-us/security/blog/2026/12/11/shadowwraith-frostymorph-reverse-engineering-secret-blizzards-net-arsenal/",
+    "date": "2026-12-11T17:00:00+00:00",
+    "contenu": "To support their objective of gaining long-term access to target systems for intelligence collection, Russian state actor Secret Blizzard extensively uses sophisticated custom .NET-based espionage frameworks that incorporate modular architectures, layered communications, and custom obfuscation to maintain persistence and increase the complexity of analysis and detection. The post ShadowWraith & FrostyMorph: Reverse engineering Secret Blizzard’s .NET arsenal appeared first on Microsoft Security Blog ."
+  },
+  {
+    "source": "Windows Blog",
+    "titre": "A new collection of Windows wallpapers, designed for you",
+    "lien": "https://blogs.windows.com/windowsexperience/2026/12/11/a-new-collection-of-windows-wallpapers-designed-for-you/",
+    "date": "2026-12-11T17:00:58+00:00",
+    "contenu": "Before you open an app or type a word, your PC has already said something. The wallpaper sets the tone. It can make a device feel calm, expansive, and unmistakably yours. The post A new collection of Windows wallpapers, designed for you appeared first on Windows Blog ."
   }
 ]
