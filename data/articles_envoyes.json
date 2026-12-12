@@ -4446,5 +4446,19 @@
     "lien": "https://blogs.windows.com/windowsexperience/2026/12/11/a-new-collection-of-windows-wallpapers-designed-for-you/",
     "date": "2026-12-11T17:00:58+00:00",
     "contenu": "Before you open an app or type a word, your PC has already said something. The wallpaper sets the tone. It can make a device feel calm, expansive, and unmistakably yours. The post A new collection of Windows wallpapers, designed for you appeared first on Windows Blog ."
+  },
+  {
+    "source": "Microsoft Security Blog",
+    "titre": "Beyond patching: Protecting your business against AI-enabled attacks like ARTEX",
+    "lien": "https://www.microsoft.com/en-us/security/blog/2026/12/11/beyond-patching-protecting-your-business-against-ai-enabled-attacks-like-artex/",
+    "date": "2026-12-12T03:20:24+00:00",
+    "contenu": "Attackers are now abusing AI-powered penetration testing frameworks to accelerate cyberattacks. ARTEX, an open-source framework used by both nation-state actors and cybercriminals, belongs to a growing category called agentic offensive frameworks (AOFs). These frameworks use AI agents to plan, adapt, and act with limited human intervention. The post Beyond patching: Protecting your business against AI-enabled attacks like ARTEX appeared first on Microsoft Security Blog ."
+  },
+  {
+    "source": "Microsoft Security Blog",
+    "titre": "Critical ASP.NET and IIS vulnerabilities: Exploitation, mitigation, and Microsoft guidance",
+    "lien": "https://www.microsoft.com/en-us/security/blog/2026/12/11/critical-asp-net-iis-vulnerabilities-exploitation-mitigation-microsoft-defender-guidance/",
+    "date": "2026-12-11T21:40:18+00:00",
+    "contenu": "Microsoft is tracking active exploitation of CVE-2026-142748 (ASP.NET on .NET Framework) and CVE-2026-105519 (IIS). Learn how the attacks work and how to patch, investigate, and detect them with Microsoft Defender. The post Critical ASP.NET and IIS vulnerabilities: Exploitation, mitigation, and Microsoft guidance appeared first on Microsoft Security Blog ."
   }
 ]
