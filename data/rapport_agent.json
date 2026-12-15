@@ -2125,5 +2125,20 @@
       "raison": "Annonce d’une nouvelle fonctionnalité majeure (support de l’extension AI stack) sur Azure Database for PostgreSQL, utile pour conseiller les clients sur l’intégration d’IA.",
       "resume": "Azure annonce la prise en charge de PostgreSQL 19 avec l’extension AI stack (azure_ai, pg_diskann, Apache AGE, pgvector) sur Azure Database for PostgreSQL Flexible Server. Cela permet aux clients de connecter plus facilement leurs modèles d’IA, de générer et de manipuler des données AI directement dans la base de données."
     }
+  },
+  {
+    "article": {
+      "source": "Azure Updates",
+      "titre": "[Launched] Generally Available: Azure Database for PostgreSQL storage autogrow for Premium SSD v2",
+      "lien": "https://azure.microsoft.com/updates?id=580100",
+      "date": "2026-12-14T18:39:50+00:00",
+      "contenu": "Azure Database for PostgreSQL now offers storage autogrow for Premium SSD v2, helping you accommodate growing data volumes without manually resizing storage or interrupting your workload. Unlike Premium SSD, which doubles storage capacity with each automa"
+    },
+    "decision": {
+      "important": true,
+      "score": 6,
+      "raison": "Nouvelle fonctionnalité Azure Database for PostgreSQL qui facilite la gestion du stockage, utile pour conseiller les clients.",
+      "resume": "Azure Database for PostgreSQL introduit la capacité d’auto‑croissance du stockage sur les disques Premium SSD v2. Cela permet aux clients d’augmenter automatiquement la capacité de stockage sans interruption, simplifiant la gestion des bases de données PostgreSQL sur Azure."
+    }
   }
 ]
