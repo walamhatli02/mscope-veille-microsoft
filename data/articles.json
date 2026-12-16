@@ -4530,5 +4530,26 @@
     "lien": "https://blog.github.com/ai-and-ml/github-copilot/how-github-copilot-fusion-can-save-energy-on-coding-agent-tasks/",
     "date": "2026-12-15T16:00:00+00:00",
     "contenu": "In a new analysis with Microsoft's AI for Good Lab, Copilot Fusion used an estimated 41% less energy per attempt than the runner-up on Terminal-Bench 4.1. The post How GitHub Copilot Fusion can save energy on coding agent tasks appeared first on The GitHub Blog ."
+  },
+  {
+    "source": "GitHub Blog",
+    "titre": "How to use evals to make GitHub Copilot more effective",
+    "lien": "https://blog.github.com/ai-and-ml/github-copilot/how-to-use-evals-to-make-github-copilot-more-effective/",
+    "date": "2026-12-16T17:31:44+00:00",
+    "contenu": "This step-by-step guide will help you make and improve the skills you use every day. The post How to use evals to make GitHub Copilot more effective appeared first on The GitHub Blog ."
+  },
+  {
+    "source": "Windows Blog",
+    "titre": "Edge makes the most of your memory with improved sleeping tabs",
+    "lien": "https://blogs.windows.com/msedgedev/2026/12/16/edge-makes-the-most-of-your-memory-with-improved-sleeping-tabs/",
+    "date": "2026-12-16T17:05:51+00:00",
+    "contenu": "Sleeping tabs have been quietly saving memory in Microsoft Edge since their debut in 2020 . With new improvements, we're now able to return even more memory b The post Edge makes the most of your memory with improved sleeping tabs appeared first on Windows Blog ."
+  },
+  {
+    "source": "Windows Blog",
+    "titre": "Announcing the Microsoft Store Awards 2026 winners",
+    "lien": "https://blogs.windows.com/windowsdeveloper/2026/12/16/announcing-the-microsoft-store-awards-2026-winners/",
+    "date": "2026-12-16T17:00:50+00:00",
+    "contenu": "The Microsoft Store Awards celebrate the apps and games that set a high bar for experiences on Windows. This year’s winners show that great Windows experiences can take many forms, from tools that help people create and l The post Announcing the Microsoft Store Awards 2026 winners appeared first on Windows Blog ."
   }
 ]
