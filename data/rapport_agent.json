@@ -2320,5 +2320,20 @@
       "raison": "L’article présente une nouvelle fonctionnalité majeure d’Azure AI Foundry (le suivi et l’évaluation des agents via des traces), ce qui peut aider l’équipe commerciale à mieux conseiller les clients sur les capacités d’IA et à valoriser les solutions Azure AI.",
       "resume": "Microsoft Azure AI Foundry permet désormais de surveiller et d’évaluer les agents, qu’ils soient hébergés dans Foundry ou en dehors, grâce à des traces détaillées. Ces traces incluent les modèles utilisés, les outils appelés, les temps d’exécution, les tokens consommés et les points d’échec, et sont envoyées à Application Insights pour une analyse comparative."
     }
+  },
+  {
+    "article": {
+      "source": "Microsoft 365 Blog",
+      "titre": "Every business needs AI FinOps. Here’s what to look for.",
+      "lien": "https://www.linkedin.com/pulse/every-business-needs-ai-finops-heres-what-look-jared-spataro-i5unc/",
+      "date": "2026-12-11T18:45:59+00:00",
+      "contenu": "Subscriptions are easy to budget for. Agents doing multi-step work aren't—and that's the spend leaders need new tools to manage. The post Every business needs AI FinOps. Here’s what to look for. appeared first on Microsoft Copilot Blog ."
+    },
+    "decision": {
+      "important": true,
+      "score": 6,
+      "raison": "L’article présente une nouvelle approche d’IA pour la gestion des dépenses (AI FinOps) liée à Microsoft Copilot, ce qui peut aider l’équipe à conseiller les clients sur l’optimisation des coûts et l’adoption de l’IA.",
+      "resume": "Microsoft met en avant l’AI FinOps, une solution d’intelligence artificielle pour gérer les dépenses liées aux abonnements et aux travaux multi‑étapes. L’article explique comment les dirigeants peuvent utiliser ces outils pour budgétiser plus efficacement et contrôler les coûts. Cela offre aux commerciaux des arguments pour proposer des solutions Copilot et d’IA afin d’optimiser les dépenses clients."
+    }
   }
 ]
