@@ -685,6 +685,21 @@
   },
   {
     "article": {
+      "source": "GitHub Blog",
+      "titre": "These are the Copilot skills GitHub employees use every day",
+      "lien": "https://blog.github.com/ai-and-ml/github-copilot/these-are-the-copilot-skills-github-employees-use-every-day/",
+      "date": "2026-12-21T16:00:00+00:00",
+      "contenu": "Five GitHub employees share how they work, what they automate, and how you can build a skill of your own. The post These are the Copilot skills GitHub employees use every day appeared first on The GitHub Blog ."
+    },
+    "decision": {
+      "important": true,
+      "score": 8,
+      "raison": "L’article traite de Copilot, une IA Microsoft très vendeuse, et montre comment les employés de GitHub l’utilisent, ce qui peut inspirer des idées de vente et de conseil pour les clients.",
+      "resume": "L’article présente cinq employés de GitHub qui partagent leurs habitudes d’utilisation de Copilot, détaillant les tâches qu’ils automatisent et les compétences qu’ils développent. Il illustre comment Copilot peut améliorer la productivité et offre des exemples concrets que l’équipe commerciale peut utiliser pour démontrer la valeur de l’IA Microsoft aux clients."
+    }
+  },
+  {
+    "article": {
       "source": "Microsoft 365 Blog",
       "titre": "Introducing Microsoft Scout: Your always-on personal agent",
       "lien": "https://www.microsoft.com/en-us/microsoft-365/blog/2026/06/02/introducing-microsoft-scout-your-always-on-personal-agent/",
