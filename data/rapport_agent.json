@@ -1871,6 +1871,21 @@
   },
   {
     "article": {
+      "source": "Azure Updates",
+      "titre": "[In preview] Public Preview: One click upgrade to Hyperscale",
+      "lien": "https://azure.microsoft.com/updates?id=583246",
+      "date": "2026-12-28T16:59:02+00:00",
+      "contenu": "The new upgrade to Azure SQL Database Hyperscale experience in SQL Server Management Studio (SSMS) provides an integrated, end-to-end path to modernize SQL Server databases to Azure. Directly from SSMS, you can assess your databases for Hyperscale readine"
+    },
+    "decision": {
+      "important": true,
+      "score": 7,
+      "raison": "Nouvelle fonctionnalité majeure d'Azure SQL Database (Hyperscale) qui permet de moderniser les bases de données SQL Server via SSMS, utile pour conseiller les clients sur la migration vers Azure.",
+      "resume": "Azure propose une mise à niveau en prévisualisation qui permet d'upgrader directement depuis SQL Server Management Studio vers l'expérience Hyperscale d'Azure SQL Database. Cette fonctionnalité offre un chemin intégré pour moderniser les bases de données SQL Server vers Azure, facilitant la migration et l'optimisation des performances."
+    }
+  },
+  {
+    "article": {
       "source": "Microsoft 365 Blog",
       "titre": "ESPC 2026 is coming to Amsterdam: Bringing Microsoft and the community together",
       "lien": "https://www.microsoft.com/en-us/microsoft-365/blog/2026/09/10/espc-2026-is-coming-to-amsterdam-bringing-microsoft-and-the-community-together/",
