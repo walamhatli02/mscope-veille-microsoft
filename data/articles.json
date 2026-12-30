@@ -4824,5 +4824,12 @@
     "lien": "https://azure.microsoft.com/updates?id=583246",
     "date": "2026-12-28T16:59:02+00:00",
     "contenu": "The new upgrade to Azure SQL Database Hyperscale experience in SQL Server Management Studio (SSMS) provides an integrated, end-to-end path to modernize SQL Server databases to Azure. Directly from SSMS, you can assess your databases for Hyperscale readine"
+  },
+  {
+    "source": "GitHub Blog",
+    "titre": "Niels Provos on bcrypt, honeypots, AI agents, and imagining how things go wrong",
+    "lien": "https://blog.github.com/security/niels-provos-on-bcrypt-honeypots-ai-agents-and-imagining-how-things-go-wrong/",
+    "date": "2026-12-29T16:00:00+00:00",
+    "contenu": "The co-creator of bcrypt talks about writing crypto code in Canada, the alleged birth of the hackathon, Google Safe Browsing, securing AI agents, cybersecurity EDM, and the forge. The post Niels Provos on bcrypt, honeypots, AI agents, and imagining how things go wrong appeared first on The GitHub Blog ."
   }
 ]
